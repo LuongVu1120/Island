@@ -1,0 +1,27 @@
+[Lưu ý: copy vào file .gitignore]
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+Coverage/
+CrashReports/
+
+# Rider / VS / VSCode
+.vs/
+.idea/
+*.user
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
